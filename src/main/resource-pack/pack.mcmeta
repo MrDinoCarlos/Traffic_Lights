@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "description": "Traffic Lights",
+    "min_format": [84, 0],
+    "max_format": [97, 1]
+  },
+  "overlays": {
+    "entries": [
+      {"directory": "hud_26_1", "min_format": [84, 0], "max_format": [84, 65535]},
+      {"directory": "hud_26_2", "min_format": [88, 0], "max_format": [88, 65535]},
+      {"directory": "hud_26_3", "min_format": [97, 0], "max_format": [97, 65535]}
+    ]
+  }
+}

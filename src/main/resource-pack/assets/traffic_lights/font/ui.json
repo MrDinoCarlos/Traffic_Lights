@@ -1,0 +1,28 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "traffic_lights:gui/editor_icons.png",
+      "ascent": 9,
+      "height": 11,
+      "chars": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "traffic_lights:gui/editor_diagrams.png",
+      "ascent": 27,
+      "height": 34,
+      "chars": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"textures":{"optics/transit_red":"traffic_lights:item/world/optics/transit_red"},"elements":[{"from":[5.552,11.792,10.928],"to":[10.448,16.688,11.072],"faces":{"south":{"texture":"#optics/transit_red","uv":[0,0,16,16]}},"shade":false,"light_emission":15}]}

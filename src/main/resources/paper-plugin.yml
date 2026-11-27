@@ -1,0 +1,13 @@
+name: Traffic_Lights
+description: $description
+prefix: traffic
+version: '${version}'
+
+main: es.mrdino.traffic_Lights.Traffic_Lights
+bootstrapper: es.mrdino.traffic_Lights.Traffic_LightsBootstrap
+loader: es.mrdino.traffic_Lights.Traffic_LightsLoader
+api-version: '26.3'
+load: STARTUP
+
+authors: [ MrDino ]
+website: www.mrdino.es

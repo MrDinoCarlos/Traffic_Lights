@@ -1,0 +1,1 @@
+{"textures":{"optics/arrow_right_green":"traffic_lights:item/world/optics/arrow_right_green"},"elements":[{"from":[5.552,-0.688,10.928],"to":[10.448,4.208,11.072],"faces":{"south":{"texture":"#optics/arrow_right_green","uv":[0,0,16,16]}},"shade":false,"light_emission":15}]}

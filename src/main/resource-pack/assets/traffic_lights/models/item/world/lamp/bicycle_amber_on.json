@@ -1,0 +1,1 @@
+{"textures":{"optics/bicycle_amber":"traffic_lights:item/world/optics/bicycle_amber"},"elements":[{"from":[6.016,6.016,10.928],"to":[9.984,9.984,11.072],"faces":{"south":{"texture":"#optics/bicycle_amber","uv":[0,0,16,16]}},"shade":false,"light_emission":15}]}

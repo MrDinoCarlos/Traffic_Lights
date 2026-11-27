@@ -1,0 +1,113 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\ue340": -1
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "traffic_lights:gui/dialog/actions.png",
+      "ascent": 12,
+      "height": 18,
+      "chars": [
+        "\ue400\ue380",
+        "\ue401\ue381",
+        "\ue402\ue382",
+        "\ue403\ue383",
+        "\ue404\ue384",
+        "\ue405\ue385",
+        "\ue406\ue386",
+        "\ue407\ue387",
+        "\ue408\ue388",
+        "\ue409\ue389",
+        "\ue40a\ue38a",
+        "\ue40b\ue38b",
+        "\ue40c\ue38c",
+        "\ue40d\ue38d",
+        "\ue40e\ue38e",
+        "\ue40f\ue38f",
+        "\ue410\ue390",
+        "\ue411\ue391",
+        "\ue412\ue392",
+        "\ue413\ue393",
+        "\ue414\ue394",
+        "\ue415\ue395",
+        "\ue416\ue396",
+        "\ue417\ue397",
+        "\ue418\ue398",
+        "\ue419\ue399",
+        "\ue41a\ue39a",
+        "\ue41b\ue39b",
+        "\ue41c\ue39c",
+        "\ue41d\ue39d",
+        "\ue41e\ue39e",
+        "\ue41f\ue39f",
+        "\ue420\ue3a0",
+        "\ue421\ue3a1",
+        "\ue422\ue3a2",
+        "\ue423\ue3a3",
+        "\ue424\ue3a4",
+        "\ue425\ue3a5",
+        "\ue426\ue3a6",
+        "\ue427\ue3a7",
+        "\ue428\ue3a8",
+        "\ue429\ue3a9",
+        "\ue42a\ue3aa",
+        "\ue42b\ue3ab",
+        "\ue42c\ue3ac",
+        "\ue42d\ue3ad",
+        "\ue42e\ue3ae",
+        "\ue42f\ue3af",
+        "\ue430\ue3b0",
+        "\ue431\ue3b1",
+        "\ue432\ue3b2",
+        "\ue433\ue3b3",
+        "\ue434\ue3b4",
+        "\ue435\ue3b5",
+        "\ue436\ue3b6",
+        "\ue437\ue3b7",
+        "\ue438\ue3b8",
+        "\ue439\ue3b9",
+        "\ue43a\ue3ba",
+        "\ue43b\ue3bb",
+        "\ue43c\ue3bc",
+        "\ue43d\ue3bd",
+        "\ue43e\ue3be",
+        "\ue43f\ue3bf",
+        "\ue440\ue3c0",
+        "\ue441\ue3c1",
+        "\ue442\ue3c2",
+        "\ue443\ue3c3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "traffic_lights:gui/dialog/mark.png",
+      "ascent": 9,
+      "height": 14,
+      "chars": [
+        "\ue341"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "traffic_lights:gui/dialog/divider.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue342"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "traffic_lights:gui/dialog/meter.png",
+      "ascent": 4,
+      "height": 6,
+      "chars": [
+        "\ue343\ue344"
+      ]
+    }
+  ]
+}

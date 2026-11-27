@@ -1,0 +1,1 @@
+{"textures":{"optics/off_round":"traffic_lights:item/world/optics/off_round"},"elements":[{"from":[5.552,2.432,10.928],"to":[10.448,7.328,11.072],"faces":{"south":{"texture":"#optics/off_round","uv":[0,0,16,16]}}}]}

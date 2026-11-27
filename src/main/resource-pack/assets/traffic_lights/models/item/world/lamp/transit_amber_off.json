@@ -1,0 +1,1 @@
+{"textures":{"optics/off_panel":"traffic_lights:item/world/optics/off_panel"},"elements":[{"from":[5.552,5.552,10.928],"to":[10.448,10.448,11.072],"faces":{"south":{"texture":"#optics/off_panel","uv":[0,0,16,16]}}}]}

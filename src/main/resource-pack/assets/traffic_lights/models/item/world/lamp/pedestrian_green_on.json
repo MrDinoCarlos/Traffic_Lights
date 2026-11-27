@@ -1,0 +1,1 @@
+{"textures":{"optics/pedestrian_green":"traffic_lights:item/world/optics/pedestrian_green"},"elements":[{"from":[5.776,2.776,10.928],"to":[10.224,7.224,11.072],"faces":{"south":{"texture":"#optics/pedestrian_green","uv":[0,0,16,16]}},"shade":false,"light_emission":15}]}

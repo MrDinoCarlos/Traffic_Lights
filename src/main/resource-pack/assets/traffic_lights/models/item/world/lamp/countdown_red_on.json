@@ -1,0 +1,1 @@
+{"textures":{"optics/countdown_red":"traffic_lights:item/world/optics/countdown_red"},"elements":[{"from":[3.6,8.776,10.928],"to":[8.048,13.224,11.072],"faces":{"south":{"texture":"#optics/countdown_red","uv":[0,0,16,16]}},"shade":false,"light_emission":15}]}

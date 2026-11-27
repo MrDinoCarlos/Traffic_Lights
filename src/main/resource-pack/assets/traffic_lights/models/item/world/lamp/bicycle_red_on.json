@@ -1,0 +1,1 @@
+{"textures":{"optics/bicycle_red":"traffic_lights:item/world/optics/bicycle_red"},"elements":[{"from":[6.016,11.056,10.928],"to":[9.984,15.024,11.072],"faces":{"south":{"texture":"#optics/bicycle_red","uv":[0,0,16,16]}},"shade":false,"light_emission":15}]}

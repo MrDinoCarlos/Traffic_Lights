@@ -1,0 +1,33 @@
+# Use en_us for English or es_es for Spanish. The server setting applies to all players.
+language: en_us
+
+collision:
+  # Invisible collision along the uprights of placed signals.
+  # Set to false and restart to disable it. Legacy plugin barriers are cleaned up as chunks load.
+  poles: true
+
+rendering:
+  lod:
+    # Use simplified 3D meshes for distant signals with the resource pack.
+    enabled: true
+    # Distance in blocks at which the detailed model starts switching to the lighter 3D model.
+    compact-distance: 20
+    # The more simplified 3D tier is opt-in.
+    distant-enabled: false
+    distant-distance: 48
+
+resource-pack:
+  enabled: true
+  # Standalone delivery. Replace localhost with the public IP or DNS name
+  # players can reach. Example public-address: '203.0.113.10'.
+  public-address: 'localhost'
+  # Local listener. Use a free TCP port separate from Minecraft's game port.
+  bind-address: '0.0.0.0'
+  port: 8254
+  # 0 advertises the local port. Example: set 9254 if a router forwards
+  # public TCP port 9254 to local TCP port 8254.
+  public-port: 0
+  required: true
+  # When enabled and Nexo is active, Nexo builds, hosts and sends its merged pack.
+  use-nexo: true
+

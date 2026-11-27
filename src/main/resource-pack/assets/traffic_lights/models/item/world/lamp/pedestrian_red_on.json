@@ -1,0 +1,1 @@
+{"textures":{"optics/pedestrian_red":"traffic_lights:item/world/optics/pedestrian_red"},"elements":[{"from":[5.776,8.776,10.928],"to":[10.224,13.224,11.072],"faces":{"south":{"texture":"#optics/pedestrian_red","uv":[0,0,16,16]}},"shade":false,"light_emission":15}]}

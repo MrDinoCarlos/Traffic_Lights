@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "traffic_lights:gui/dialog/design_panel.png",
+      "ascent": 72,
+      "height": 72,
+      "chars": [
+        "\ue110\ue111\ue112\ue113\ue114\ue115"
+      ]
+    }
+  ]
+}
