@@ -3,11 +3,21 @@ description: $description
 prefix: traffic
 version: '${version}'
 
-main: es.mrdino.traffic_Lights.Traffic_Lights
-bootstrapper: es.mrdino.traffic_Lights.Traffic_LightsBootstrap
-loader: es.mrdino.traffic_Lights.Traffic_LightsLoader
-api-version: '26.3'
-load: STARTUP
+main: es.mrdino.trafficlights.TrafficLights
+api-version: '${apiVersion}'
+load: POSTWORLD
 
 authors: [ MrDino ]
-website: www.mrdino.es
+website: https://www.mrdino.es
+
+dependencies:
+  server:
+    Nexo:
+      load: BEFORE
+      required: false
+      join-classpath: false
+
+permissions:
+  trafficlights.admin:
+    description: Place and manage traffic signals and controllers
+    default: op
